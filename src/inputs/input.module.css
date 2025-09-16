@@ -1,0 +1,24 @@
+body{ 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{ 
+    text-align: center;
+}
+input{
+
+width: 100%;
+padding: 20px;
+
+
+}
+
+p{ 
+
+ width: 500px;
+  word-break: break-word; 
+ 
+  text-align: center;
+}
